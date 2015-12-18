@@ -1,0 +1,2 @@
+Welcome to the matchex wiki!
+This programme will match candidates to jobs according to a number of criteria. As it stands, the algorithm generates an _n_ by _m_ array to which the Munkres (or Hungarian) algorithm is applied.
